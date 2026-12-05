@@ -1,0 +1,5 @@
+# Быстрая модель для ask.py: Qwen3-4B-Instruct-2507 (без «размышлений»).
+# Тег qwen3:4b — это Thinking-2507, он всегда рассуждает вслух и не годится.
+# Сборка: ollama create qwen3-bee-4b -f service/ollama/Modelfile.4b
+FROM qwen3:4b-instruct-2507-q4_K_M
+PARAMETER num_ctx 12288
