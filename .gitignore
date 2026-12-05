@@ -1,0 +1,21 @@
+# Материалы курса и производные от них — не публикуются
+getcourse/
+audio/
+vault/
+archive/
+pipeline/transcripts/
+pipeline/logs/
+pipeline/.list.tsv
+pipeline/errors.log
+pipeline/taxonomy.md
+pipeline/articles/batches/
+
+# Личные данные и результаты прогонов
+service/chats/
+service/tests/answers/
+
+# Окружение
+venv/
+__pycache__/
+.DS_Store
+.claude/
